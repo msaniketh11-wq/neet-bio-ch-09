@@ -30,12 +30,12 @@ export default function ConnectomicsView({ currentView, navigateTo, selectedGlan
             <div style={{ background: '#fff', borderRadius: '20px', padding: '24px', border: '1px solid #e2e8f0', boxShadow: '0 4px 12px rgba(0,0,0,0.03)', position: 'relative', overflow: 'hidden' }}>
               <div style={{ position: 'absolute', top: 0, left: 0, width: '4px', height: '100%', background: '#6366f1' }}></div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' }}>
-                <div style={{ fontSize: '24px' }}>ðŸ§ </div>
+                <div style={{ fontSize: '24px' }}>&#x1F9E0;</div>
                 <div style={{ fontSize: '12px', fontWeight: 800, background: '#6366f115', color: '#6366f1', padding: '4px 10px', borderRadius: '100px' }}>Master Axis</div>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
                 <span style={{ fontWeight: 800, color: '#1e1b4b' }}>Hypothalamus</span>
-                <span style={{ color: '#94a3b8' }}>â†’</span>
+                <span style={{ color: '#94a3b8' }}>&rarr;</span>
                 <span style={{ fontWeight: 800, color: '#6366f1' }}>Pituitary Gland</span>
               </div>
               <p style={{ margin: 0, fontSize: '14px', color: '#64748b', lineHeight: 1.6 }}>GnRH, TRH, CRH, GHRH &amp; Somatostatin reach the anterior pituitary via portal circulatory system, while posterior pituitary is under direct neural control.</p>
@@ -44,13 +44,13 @@ export default function ConnectomicsView({ currentView, navigateTo, selectedGlan
             <div style={{ background: '#fff', borderRadius: '20px', padding: '24px', border: '1px solid #e2e8f0', boxShadow: '0 4px 12px rgba(0,0,0,0.03)', position: 'relative', overflow: 'hidden' }}>
               <div style={{ position: 'absolute', top: 0, left: 0, width: '4px', height: '100%', background: '#0d9488' }}></div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' }}>
-                <div style={{ fontSize: '24px' }}>ðŸ©¸</div>
+                <div style={{ fontSize: '24px' }}>&#x1FA78;</div>
                 <div style={{ fontSize: '12px', fontWeight: 800, background: '#0d948815', color: '#0d9488', padding: '4px 10px', borderRadius: '100px' }}>Homeostasis</div>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
-                <span style={{ fontWeight: 800, color: '#1e1b4b' }}>Pancreas Î±-cells (Glucagon)</span>
-                <span style={{ color: '#94a3b8' }}>â†”</span>
-                <span style={{ fontWeight: 800, color: '#0d9488' }}>Pancreas Î²-cells (Insulin)</span>
+                <span style={{ fontWeight: 800, color: '#1e1b4b' }}>Pancreas &alpha;-cells (Glucagon)</span>
+                <span style={{ color: '#94a3b8' }}>&harr;</span>
+                <span style={{ fontWeight: 800, color: '#0d9488' }}>Pancreas &beta;-cells (Insulin)</span>
               </div>
               <p style={{ margin: 0, fontSize: '14px', color: '#64748b', lineHeight: 1.6 }}>Antagonistic dual regulation: Glucagon induces glycogenolysis/gluconeogenesis (hyperglycemic), while Insulin promotes glucose uptake &amp; glycogenesis (hypoglycemic).</p>
             </div>
@@ -58,15 +58,15 @@ export default function ConnectomicsView({ currentView, navigateTo, selectedGlan
             <div style={{ background: '#fff', borderRadius: '20px', padding: '24px', border: '1px solid #e2e8f0', boxShadow: '0 4px 12px rgba(0,0,0,0.03)', position: 'relative', overflow: 'hidden' }}>
               <div style={{ position: 'absolute', top: 0, left: 0, width: '4px', height: '100%', background: '#7c3aed' }}></div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' }}>
-                <div style={{ fontSize: '24px' }}>ðŸ¦´</div>
+                <div style={{ fontSize: '24px' }}>&#x1F9B4;</div>
                 <div style={{ fontSize: '12px', fontWeight: 800, background: '#7c3aed15', color: '#7c3aed', padding: '4px 10px', borderRadius: '100px' }}>Calcium Balance</div>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
                 <span style={{ fontWeight: 800, color: '#1e1b4b' }}>Parathyroid (PTH)</span>
-                <span style={{ color: '#94a3b8' }}>â†”</span>
+                <span style={{ color: '#94a3b8' }}>&harr;</span>
                 <span style={{ fontWeight: 800, color: '#7c3aed' }}>Thyroid (TCT)</span>
               </div>
-              <p style={{ margin: 0, fontSize: '14px', color: '#64748b', lineHeight: 1.6 }}>PTH increases blood CaÂ²âº levels by bone resorption &amp; renal reabsorption (hypercalcemic), while Thyrocalcitonin (TCT) lowers blood CaÂ²âº levels.</p>
+              <p style={{ margin: 0, fontSize: '14px', color: '#64748b', lineHeight: 1.6 }}>PTH increases blood Ca&sup2;&plus; levels by bone resorption &amp; renal reabsorption (hypercalcemic), while Thyrocalcitonin (TCT) lowers blood Ca&sup2;&plus; levels.</p>
             </div>
           </div>
         </main>

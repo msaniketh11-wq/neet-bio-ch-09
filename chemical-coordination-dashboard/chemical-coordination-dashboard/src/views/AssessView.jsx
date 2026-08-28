@@ -26,7 +26,7 @@ export default function AssessView({ selectedSkillIndex, navigateTo, onOpenAsses
     <div className="app-view active">
       <div className="cell-page">
         <nav className="cell-nav">
-          <button className="cell-nav-back" onClick={() => navigateTo('skills')}>â† Back to Skills</button>
+          <button className="cell-nav-back" onClick={() => navigateTo('skills')}>&larr; Back to Skills</button>
         </nav>
         <main style={{ maxWidth: '1000px', margin: '0 auto', padding: '40px 24px' }}>
           {!assessSubmitted ? (
@@ -48,12 +48,12 @@ export default function AssessView({ selectedSkillIndex, navigateTo, onOpenAsses
 
                       <div style={{ display: 'flex', gap: '12px', justifyContent: 'space-between', marginTop: '32px' }}>
                         <button onClick={() => setAssessMarked(prev => ({ ...prev, [assessIndex]: !prev[assessIndex] }))} style={{ padding: '10px 18px', borderRadius: '100px', border: '1px solid #e2e8f0', background: '#fff', fontWeight: 700, cursor: 'pointer' }}>
-                          {assessMarked[assessIndex] ? 'âœ“ Marked for Review' : 'Mark for Review'}
+                          {assessMarked[assessIndex] ? '&#x2713; Marked for Review' : 'Mark for Review'}
                         </button>
                         <div style={{ display: 'flex', gap: '12px' }}>
-                          {assessIndex > 0 && <button onClick={() => setAssessIndex(prev => prev - 1)} style={{ padding: '10px 18px', borderRadius: '100px', border: '1px solid #e2e8f0', background: '#fff', fontWeight: 700, cursor: 'pointer' }}>â† Previous</button>}
+                          {assessIndex > 0 && <button onClick={() => setAssessIndex(prev => prev - 1)} style={{ padding: '10px 18px', borderRadius: '100px', border: '1px solid #e2e8f0', background: '#fff', fontWeight: 700, cursor: 'pointer' }}>&larr; Previous</button>}
                           <button onClick={() => setAssessIndex(prev => Math.min(prev + 1, 14))} style={{ padding: '10px 24px', borderRadius: '100px', border: 'none', background: 'var(--cell-indigo)', color: '#fff', fontWeight: 800, cursor: 'pointer' }}>
-                            {assessIndex === 14 ? 'Finish' : 'Next â†’'}
+                            {assessIndex === 14 ? 'Finish' : 'Next &rarr;'}
                           </button>
                         </div>
                       </div>
@@ -98,7 +98,7 @@ export default function AssessView({ selectedSkillIndex, navigateTo, onOpenAsses
           ) : (
             <div style={{ background: '#fff', borderRadius: '24px', padding: '40px', border: '1px solid #e2e8f0', boxShadow: 'var(--cell-sh)' }}>
               <div style={{ textAlign: 'center', marginBottom: '32px' }}>
-                <div style={{ fontSize: '64px', marginBottom: '8px' }}>🏆</div>
+                <div style={{ fontSize: '64px', marginBottom: '8px' }}>&#x1F3C6;</div>
                 <h2 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '32px', fontWeight: 900, color: '#1e1b4b', margin: 0 }}>Assessment Results</h2>
                 {(() => {
                   let score = 0;

@@ -83,7 +83,7 @@ export default function ExamEdgeView({ currentView, navigateTo }) {
             <div style={{ background: '#fff', borderRadius: '24px', padding: '36px', border: '1px solid #e2e8f0', boxShadow: 'var(--cell-sh)' }}>
               <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '24px', fontWeight: 900, color: '#1e1b4b', marginBottom: '8px' }}>NEET MCQs Practice</h3>
               <p style={{ color: '#64748b', marginBottom: '24px' }}>Practice high-yield NEET multiple choice questions from Chapter 19.</p>
-              <button onClick={() => navigateTo('terminology')} style={{ padding: '14px 28px', background: '#ef4444', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Launch Interactive Quiz Mode ðŸ§ª</button>
+              <button onClick={() => navigateTo('terminology')} style={{ padding: '14px 28px', background: '#ef4444', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Launch Interactive Quiz Mode &#x1F9EA;</button>
             </div>
           )}
 
@@ -100,15 +100,15 @@ export default function ExamEdgeView({ currentView, navigateTo }) {
               </div>
 
               <div style={{ display: 'flex', gap: '12px', marginBottom: '32px' }}>
-                <button onClick={checkAllBlanks} style={{ padding: '12px 24px', background: 'var(--cell-indigo)', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Check All Answers âœ“</button>
-                <button onClick={resetAllBlanks} style={{ padding: '12px 24px', background: '#fff', color: '#64748b', border: '1.5px solid #e2e8f0', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Reset All ðŸ”„</button>
+                <button onClick={checkAllBlanks} style={{ padding: '12px 24px', background: 'var(--cell-indigo)', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Check All Answers &#x2713;</button>
+                <button onClick={resetAllBlanks} style={{ padding: '12px 24px', background: '#fff', color: '#64748b', border: '1.5px solid #e2e8f0', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Reset All &#x1F504;</button>
               </div>
 
               <div style={{ display: 'grid', gap: '20px' }}>
                 {BLANKS_QUESTIONS_DATA.map((q, idx) => {
                   const st = blanksState[q.id] || {};
                   return (
-                    <div key={q.id} className={interactive-blank-box } style={{ padding: '20px', borderRadius: '16px', border: '1px solid #e2e8f0', background: st.checked ? (st.isCorrect ? '#ecfdf5' : '#fef2f2') : '#f8fafc' }}>
+                    <div key={q.id} className="interactive-blank-box" style={{ padding: '20px', borderRadius: '16px', border: '1px solid #e2e8f0', background: st.checked ? (st.isCorrect ? '#ecfdf5' : '#fef2f2') : '#f8fafc' }}>
                       <div style={{ fontSize: '16px', fontWeight: 700, color: '#0f172a', lineHeight: 1.6 }}>
                         <span style={{ color: 'var(--cell-indigo)', fontWeight: 900, marginRight: '6px' }}>{idx + 1}.</span> {q.text}
                       </div>
@@ -118,14 +118,14 @@ export default function ExamEdgeView({ currentView, navigateTo }) {
                         <button onClick={() => checkSingleBlank(q.id)} style={{ padding: '10px 18px', background: 'rgba(79,70,229,0.1)', color: 'var(--cell-indigo)', border: '1px solid rgba(79,70,229,0.2)', borderRadius: '10px', fontWeight: 800, cursor: 'pointer', fontSize: '13px' }}>Submit</button>
                         {st.checked && (
                           <span style={{ fontWeight: 800, fontSize: '14px', color: st.isCorrect ? 'var(--cell-success)' : 'var(--cell-wrong)' }}>
-                            {st.isCorrect ? 'âœ“ Correct!' : 'âœ— Incorrect'}
+                            {st.isCorrect ? '&#x2713; Correct!' : '&#x2717; Incorrect'}
                           </span>
                         )}
                       </div>
 
                       {st.checked && (
                         <div style={{ marginTop: '14px', padding: '12px 16px', borderRadius: '100px', fontSize: '14px', background: st.isCorrect ? '#d1fae5' : '#fee2e2', color: st.isCorrect ? '#065f46' : '#991b1b' }}>
-                          <strong>{st.isCorrect ? 'âœ“ Perfect!' : 'âŒ Incorrect.'}</strong> Correct Answer: <strong>{q.displayAnswer}</strong>
+                          <strong>{st.isCorrect ? '&#x2713; Perfect!' : '&#x274C; Incorrect.'}</strong> Correct Answer: <strong>{q.displayAnswer}</strong>
                         </div>
                       )}
                     </div>
@@ -148,8 +148,8 @@ export default function ExamEdgeView({ currentView, navigateTo }) {
               </div>
 
               <div style={{ display: 'flex', gap: '12px', marginBottom: '32px' }}>
-                <button onClick={checkAllMatch} style={{ padding: '12px 24px', background: 'var(--cell-teal)', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Verify Matches âœ“</button>
-                <button onClick={resetAllMatch} style={{ padding: '12px 24px', background: '#fff', color: '#64748b', border: '1.5px solid #e2e8f0', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Reset Matches ðŸ”„</button>
+                <button onClick={checkAllMatch} style={{ padding: '12px 24px', background: 'var(--cell-teal)', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Verify Matches &#x2713;</button>
+                <button onClick={resetAllMatch} style={{ padding: '12px 24px', background: '#fff', color: '#64748b', border: '1.5px solid #e2e8f0', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Reset Matches &#x1F504;</button>
               </div>
 
               <div style={{ display: 'grid', gap: '16px' }}>
@@ -168,14 +168,14 @@ export default function ExamEdgeView({ currentView, navigateTo }) {
                           </select>
                           {st.checked && (
                             <span style={{ fontWeight: 800, fontSize: '14px', color: st.isCorrect ? 'var(--cell-success)' : 'var(--cell-wrong)' }}>
-                              {st.isCorrect ? 'âœ“ Correct!' : 'âœ— Incorrect'}
+                              {st.isCorrect ? '&#x2713; Correct!' : '&#x2717; Incorrect'}
                             </span>
                           )}
                         </div>
                       </div>
                       {st.checked && !st.isCorrect && (
                         <div style={{ marginTop: '12px', padding: '10px 16px', borderRadius: '100px', fontSize: '14px', background: '#fee2e2', color: '#991b1b' }}>
-                          âŒ Incorrect Match. Right Answer: <strong>{m.correctText}</strong>
+                          &#x274C; Incorrect Match. Right Answer: <strong>{m.correctText}</strong>
                         </div>
                       )}
                     </div>
@@ -189,7 +189,7 @@ export default function ExamEdgeView({ currentView, navigateTo }) {
             <div style={{ background: '#fff', borderRadius: '24px', padding: '36px', border: '1px solid #e2e8f0', boxShadow: 'var(--cell-sh)' }}>
               <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '24px', fontWeight: 900, color: '#1e1b4b', marginBottom: '16px' }}>NCERT Chapter 19 Exercises</h3>
               <p style={{ color: '#64748b', lineHeight: 1.6 }}>All textbook exercises are fully resolved in the <strong>Skills &amp; Mastery</strong> section under Section 'Exercises'.</p>
-              <button onClick={() => navigateTo('skills')} style={{ marginTop: '16px', padding: '12px 28px', background: 'var(--cell-indigo)', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Open NCERT Exercises in Skills â†’</button>
+              <button onClick={() => navigateTo('skills')} style={{ marginTop: '16px', padding: '12px 28px', background: 'var(--cell-indigo)', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 800, cursor: 'pointer' }}>Open NCERT Exercises in Skills &rarr;</button>
             </div>
           )}
         </main>

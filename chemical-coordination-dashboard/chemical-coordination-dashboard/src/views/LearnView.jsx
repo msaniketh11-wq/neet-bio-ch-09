@@ -10,7 +10,7 @@ export default function LearnView({ selectedSkillIndex, navigateTo, onOpenLearn 
     <div className="app-view active">
       <div className="cell-page">
         <nav className="cell-nav">
-          <button className="cell-nav-back" onClick={() => navigateTo('skills')}>â† Back to Skills</button>
+          <button className="cell-nav-back" onClick={() => navigateTo('skills')}>&larr; Back to Skills</button>
         </nav>
         <main style={{ maxWidth: '900px', margin: '0 auto', padding: '40px 24px' }}>
           <div className="learning-panel" style={{ background: '#fff', borderRadius: '24px', padding: '40px', border: '1px solid #e2e8f0', boxShadow: 'var(--cell-sh)' }}>
@@ -30,9 +30,9 @@ export default function LearnView({ selectedSkillIndex, navigateTo, onOpenLearn 
               </section>
             ))}
             <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '32px' }}>
-              <button onClick={() => navigateTo('skills')} style={{ padding: '12px 24px', borderRadius: '100px', border: '1px solid #e2e8f0', background: '#fff', fontWeight: 700, cursor: 'pointer' }}>â† Back to Core Skills</button>
+              <button onClick={() => navigateTo('skills')} style={{ padding: '12px 24px', borderRadius: '100px', border: '1px solid #e2e8f0', background: '#fff', fontWeight: 700, cursor: 'pointer' }}>&larr; Back to Core Skills</button>
               {selectedSkillIndex < NCERT_SKILLS_SECTIONS.length - 1 && (
-                <button onClick={() => onOpenLearn(selectedSkillIndex + 1)} style={{ padding: '12px 24px', borderRadius: '100px', border: 'none', background: 'var(--cell-indigo)', color: '#fff', fontWeight: 700, cursor: 'pointer' }}>Next Topic â†’</button>
+                <button onClick={() => onOpenLearn(selectedSkillIndex + 1)} style={{ padding: '12px 24px', borderRadius: '100px', border: 'none', background: 'var(--cell-indigo)', color: '#fff', fontWeight: 700, cursor: 'pointer' }}>Next Topic &rarr;</button>
               )}
             </div>
           </div>

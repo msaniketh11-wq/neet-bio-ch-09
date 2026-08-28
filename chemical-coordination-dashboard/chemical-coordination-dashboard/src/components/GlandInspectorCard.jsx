@@ -8,7 +8,7 @@ export default function GlandInspectorCard({ selectedGland, navigateTo }) {
     <div style={{ background: '#fff', borderRadius: '24px', padding: '32px', border: '1px solid #e2e8f0', boxShadow: 'var(--cell-sh)' }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '20px' }}>
         <div style={{ width: '52px', height: '52px', borderRadius: '14px', background: 'rgba(79,70,229,0.1)', color: 'var(--cell-indigo)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '26px', fontWeight: 900 }}>
-          ðŸ§¬
+          &#x1F9EC;
         </div>
         <div>
           <h2 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '26px', fontWeight: 900, color: 'var(--cell-text)', margin: 0 }}>
@@ -42,7 +42,7 @@ export default function GlandInspectorCard({ selectedGland, navigateTo }) {
         onClick={() => navigateTo('skills')}
         style={{ padding: '10px 22px', background: 'var(--cell-indigo)', color: '#fff', border: 'none', borderRadius: '100px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}
       >
-        Read full section in Skills â†’
+        Read full section in Skills &rarr;
       </button>
     </div>
   );
